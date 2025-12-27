@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СибНИИСХоз - Научный садовый центр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-text">
+                <h1>СибНИИСХоз</h1>
+                <p>Научный садовый центр</p>
+            </div>
+        </div>
+
+        <button class="burger-menu" id="burgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a class="nav-btn" href="#contacts">Контакты</a>
+            <a class="nav-btn" href="#guest">Гостевая</a>
+            <a class="nav-btn" href="#price">Цены</a>   
+            <button class="login-btn" id="openLoginBtn">Вход</button>
+            <button class="register-btn" id="openRegisterBtn">Регистрация</button>
+        </nav>
+    </header>
+
+    <div class="popup" id="loginPopup">
+        <div class="popup-content">
+            <button class="popup-close" id="closeLogin">&times;</button>
+            <h2>Вход</h2>
+            <form class="popup-form">
+                <div class="form-group">
+                    <legend>Логин или Email</legend>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <legend>Пароль</legend>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="popup-submit-btn">Войти</button>
+                <p class="popup-switch"><a href="#" id="switchToRegister">Регистрация</a></p>
+            </form>
+        </div>
+    </div>
+
+    <div class="popup" id="registerPopup">
+        <div class="popup-content">
+            <button class="popup-close" id="closeRegister">&times;</button>
+            <h2>Регистрация</h2>
+            <form class="popup-form">
+                <div class="form-group">
+                    <legend>Имя</legend>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <legend>Email</legend>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <legend>Пароль</legend>
+                    <input type="password" required>
+                </div>
+                <div class="form-group">
+                    <legend>Повторите пароль</legend>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="popup-submit-btn">Регистрация</button>
+                <p class="popup-switch"><a href="#" id="switchToLogin">Войти</a></p>
+            </form>
+        </div>
+    </div>
+
+    <aside class="sidebar">
+        <h3>Категории</h3>
+        <ul>
+            <li>Укорененный черенок</li>
+            <li>Одревесневший черенок</li>
+            <li>Зимняя прививка</li>
+            <li>Сопутствующие товары</li>
+            <li>Цены ЗКС</li>
+            <li>Описание сортов</li>
+            <li>Контакты</li>
+            <li>Гостевая книга</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <section class="slider-section">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="Приложение/smorodina.jpg" alt="img1">
+                    <h2>Сад СибНИИСХоза</h2>
+                    <p>Более 200 сортов плодово-ягодных культур</p>
+                </div>
+                <div class="slide">
+                    <img src="Приложение/gortenzia3.jpg" alt="img2">
+                    <h2>Качественный посадочный материал</h2>
+                    <p>Адаптированный к сибирскому климату</p>
+                </div>
+                <div class="slide">
+                    <img src="Приложение/sopyt-tovar2.jpg" alt="img3">
+                    <h2>С 1945 года</h2>
+                    <p>Опыт, наука и любовь к земле</p>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev-btn">&lt;</button>
+                <div class="dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                <button class="next-btn">&gt;</button>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <h2>Поиск сортов</h2>
+            <div class="search-box">
+                <input type="text" placeholder="Введите название сорта">
+                <button class="search-btn">Найти</button>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>О нас</h2>
+            <div class="about-content">
+                <p><strong>Сибирский научно-исследовательский институт сельского хозяйства (СибНИИСХоз)</strong> 
+                    ведет свою историю от опытного хутора Сибирского казачьего войска, основанного в 1828 году.</p>
+
+                <p>Это первый в Сибири и один из первых в России опытных хозяйств. Указ о создании Омского опытного 
+                    хутора издал И. А. Вельяминов, генерал-губернатор Западной Сибири.</p>
+
+                <p>В 1933 г. на базе Омского опытного хутора был создан Сибирский научно-исследовательский институт 
+                    сельского хозяйства.</p>
+
+                <p>Первые посадки плодово-ягодных деревьев и кустарников были произведены весной 1945 года.</p>
+
+                <p>Одно из основных направлений деятельности института — селекция зерновых кормовых культур, так же 
+                    производством посадочного материала плодово-ягодных декоративных культур, селекционных и многолетних цветов.</p>
+
+                <p>Достижение в данной области — селекционные и многолетние городе более двухсот сортов 
+                    различных культур, которые характеризуются высоким генетическим потенциалом продуктивности, 
+                    скороспелостью, устойчивостью к стрессам и способным давать продукцию хорошего качества.</p>
+
+                <p>На сегодняшний день продолжается работа по изучению новых сортов более 40 культур. 
+                    Расширяется работа по изучению новых перспективных направлений садоводства.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="footer-content">
+            <div class="company-info">
+                <h3>СибНИИСХоз</h3>
+                <p>Научный садовый центр</p>
+            </div>
+
+            <div class="contact-info">
+                <h4>Контакты</h4>
+                <h5>Адрес</h5>
+                <p> г. Омск, ул. Королева, 28А</p>
+                <h5>Телефон</h5>
+                <p> +7 (913) 644-10-56</p>
+                <h5>Почта</h5>
+                <p>a-novitskyi@mil.ru</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 СибНИИСХоз. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
